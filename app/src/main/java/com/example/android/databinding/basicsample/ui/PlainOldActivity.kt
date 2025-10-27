@@ -81,7 +81,8 @@ class PlainOldActivity : AppCompatActivity() {
 
         val color = getAssociatedColor(viewModel.popularity, this)
 
-        ImageViewCompat.setImageTintList(image, ColorStateList.valueOf(color))
+        ImageViewCompat
+            .setImageTintList(image, ColorStateList.valueOf(color))
 
         image.setImageDrawable(getDrawablePopularity(viewModel.popularity, this))
     }
